@@ -1,2 +1,1 @@
-# nimba.github.com
-Reseau Guineen des Aires Protegees
+https://regap2527.github.io/nimba.github.com/
